@@ -14,3 +14,7 @@ Problem:
 Osäker på colorpalette och layouten behöver ändras.
 
 15/03/2024
+
+09/04/24
+ska börja lite på mobil layout
+Jag gjorde scroll feature
