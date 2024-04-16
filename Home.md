@@ -14,7 +14,13 @@ Problem:
 Osäker på colorpalette och layouten behöver ändras.
 
 15/03/2024
+Fixade till navbar och generell layout för mobile layout
 
 09/04/24
-ska börja lite på mobil layout
+Carousel feature
 Jag gjorde scroll feature
+
+15/04/24
+Fixade till layout för mobile och hamburger
+
+16/04/24 (lektion)
