@@ -24,3 +24,6 @@ Jag gjorde scroll feature
 Fixade till layout för mobile och hamburger
 
 16/04/24 (lektion)
+fixat upp phone layout
+footer
+social
