@@ -1,5 +1,8 @@
 https://www.figma.com/file/XSfueAM3ROfdzUfae3lyB5/Portfolio?type=design&node-id=0-1&mode=design&t=6bayiA9VLqnEC0Mv-0
 
+html test - https://validator.w3.org/nu/#textarea
+css test - https://www.projectwallace.com/css-code-quality
+
 03/03/24
 Började på figma
 Kollade på andra hemsidor för inspiration
@@ -27,3 +30,5 @@ Fixade till layout för mobile och hamburger
 fixat upp phone layout
 footer
 social
+
+19/04/24 (lektion)
