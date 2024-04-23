@@ -21,6 +21,8 @@ Fixade till navbar och generell layout för mobile layout
 
 09/04/24
 Carousel feature
+
+
 Jag gjorde scroll feature
 
 15/04/24
@@ -37,4 +39,10 @@ Lösning: Regroupade. Nav-scroll och hamburg i en container. Sen gjorde om gridd
 Css test - 96 100 100
 HTML test - Hade några ostängda taggar och tomma href länkar.
 Jag gjorde i princip klar all grund för mobile nav. Nu är det bara fixa till navbar så att den är kompatibel med desktop.
+
+23/04/24 (lektion)
+Jag gjorde klar navbar
+Problem med list och att inlineblock inte fungerar: lösning maybe, byt så det inte är lista.
+Börjat göra mer på mainpage delen. img, structure etc.
+
 
