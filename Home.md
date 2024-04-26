@@ -33,16 +33,20 @@ fixat upp phone layout
 footer
 social
 
-19/04/24 (lektion)
+19/04/24 (lektion) fredag
 Problem: phone-nav och desktop-nav - få de att fungera tillsammans med olika layouts
 Lösning: Regroupade. Nav-scroll och hamburg i en container. Sen gjorde om gridden lite.
 Css test - 96 100 100
 HTML test - Hade några ostängda taggar och tomma href länkar.
 Jag gjorde i princip klar all grund för mobile nav. Nu är det bara fixa till navbar så att den är kompatibel med desktop.
 
-23/04/24 (lektion)
+23/04/24 (lektion) torsdag
 Jag gjorde klar navbar
 Problem med list och att inlineblock inte fungerar: lösning maybe, byt så det inte är lista.
 Börjat göra mer på mainpage delen. img, structure etc.
 
-
+26/04/24 (lektion) fredag
+CSS test - gjorde ingen
+HTML test - gjorde ingen
+Gjorde triangel för bakgrund.
+Lekte runt med ::after
