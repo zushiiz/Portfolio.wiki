@@ -46,7 +46,9 @@ Problem med list och att inlineblock inte fungerar: lösning maybe, byt så det 
 Börjat göra mer på mainpage delen. img, structure etc.
 
 26/04/24 (lektion) fredag
+list lösning: display flex
 CSS test - gjorde ingen
 HTML test - gjorde ingen
 Gjorde triangel för bakgrund.
 Lekte runt med ::after
+Problem: Triangel vill inte sitta kvar, position absoulute.
