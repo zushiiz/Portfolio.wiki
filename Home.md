@@ -52,3 +52,8 @@ HTML test - gjorde ingen
 Gjorde triangel för bakgrund.
 Lekte runt med ::after
 Problem: Triangel vill inte sitta kvar, position absoulute.
+
+29/04/24 
+lösning till triangel. Ny container, stor triangel
+CSS test - 96 - 100 - 100
+HTML test - ganska bs
