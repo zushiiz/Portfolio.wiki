@@ -57,3 +57,6 @@ Problem: Triangel vill inte sitta kvar, position absoulute.
 lösning till triangel. Ny container, stor triangel
 CSS test - 96 - 100 - 100
 HTML test - ganska bs
+
+30/04/24 lektion
+Har har har har har, fixa text boxes, fixa bilder, placeholder, etc.
