@@ -60,3 +60,8 @@ HTML test - ganska bs
 
 30/04/24 lektion
 Har har har har har, fixa text boxes, fixa bilder, placeholder, etc.
+
+04/05/24
+gjorde mycket
+footer, gjorde om taggar, footer structure, gjorde om hamburger meny - nu den är från sidan, la till partners, fixa lite med färger. 
+Problem: hur ska socials se ut?!?! och färger måste ändras
