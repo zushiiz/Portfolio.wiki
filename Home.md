@@ -72,5 +72,5 @@ Gjorde en github js, med fetch och sånt. inte mycket problem eller strul, fick 
 Kommer inte göra några validerings tester tills jag är mer färdig I think, för mycket att göra. Cut down nu fokuserar jag bara på 2 sidor, main page och projects de är viktigast, kanske gör about me.
 
 13/05/24
-Kommer nog bli klar med allt jag vill
+Är fortfarande sjuk men kommer nog bli klar med allt jag vill
 Gjorde om till en hel ny layout. Problem: lite jobbigt att jobba med mina gamla html containers för ny layout men har inte tid för att göra nya så jag får anpassa så gott som möjligt. Kommer nog ta bort triangeln. Stylade också klar github-repo för både phone och desktop.
