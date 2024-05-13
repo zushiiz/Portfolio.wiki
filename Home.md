@@ -67,9 +67,10 @@ footer, gjorde om taggar, footer structure, gjorde om hamburger meny - nu den ä
 Problem: hur ska socials se ut?!?! och färger måste ändras
 
 12/05/2024
-session 1 (13.00 - 14.30)
 Behind schedule för jag blev sjuk 👍 
 Gjorde en github js, med fetch och sånt. inte mycket problem eller strul, fick hjälp av mister Dogman :)
 Kommer inte göra några validerings tester tills jag är mer färdig I think, för mycket att göra. Cut down nu fokuserar jag bara på 2 sidor, main page och projects de är viktigast, kanske gör about me.
 
-session 2 (??? - ???)
+13/05/24
+Kommer nog bli klar med allt jag vill
+Gjorde om till en hel ny layout. Problem: lite jobbigt att jobba med mina gamla html containers för ny layout men har inte tid för att göra nya så jag får anpassa så gott som möjligt. Kommer nog ta bort triangeln. Stylade också klar github-repo för både phone och desktop.
