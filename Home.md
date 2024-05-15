@@ -74,3 +74,6 @@ Kommer inte göra några validerings tester tills jag är mer färdig I think, f
 13/05/24
 Är fortfarande sjuk men kommer nog bli klar med allt jag vill
 Gjorde om till en hel ny layout. Problem: lite jobbigt att jobba med mina gamla html containers för ny layout men har inte tid för att göra nya så jag får anpassa så gott som möjligt. Kommer nog ta bort triangeln. Stylade också klar github-repo för både phone och desktop.
+
+15/05/24
+Justeringar så nya layouten ser bra ut. Fixade till footer och svg icons.
