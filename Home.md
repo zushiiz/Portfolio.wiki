@@ -77,3 +77,9 @@ Gjorde om till en hel ny layout. Problem: lite jobbigt att jobba med mina gamla 
 
 15/05/24
 Justeringar så nya layouten ser bra ut. Fixade till footer och svg icons.
+
+17/05/24
+Gjorde en snabb darkmode knapp, färger inte helt klar men good enough
+Sista Html och css test innan redovisning.
+Css - 1 problem, för många deklarationer i under vissa selektorer.
+html - inga problem
